@@ -94,8 +94,8 @@ Ze hebben beide een ID. Dit heb ik gedaan zodat de JavaScript ze kan onderscheid
 
 De CSS voor de section is ook nog erg standaard en is niet van toepassing op de micro interactie.
 Ik gebruik dezelfde styling voor beide HTML sections. Ze hebben allebei dezelfde class (eentje met een extra active class). Alleen hebben ze dus een verschillende ID, zodat de JavaScript ze uit elkaar kan halen.
-
 <br>
+
 ```CSS
 .card-list {
     display: none;
@@ -127,4 +127,5 @@ Ik gebruik dezelfde styling voor beide HTML sections. Ze hebben allebei dezelfde
   .card:hover {
     box-shadow: 0 8px 16px 0 rgba(0,0,0,0.3);
   }
+
 ```
