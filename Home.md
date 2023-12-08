@@ -1,4 +1,10 @@
-Welcome to the fix-the-flow-interactive-website wiki!
+# 👋🏼 Hi!
+
+Welkom op de repository van mijn website voor de opdrachtgever De Hallen.
+
+In deze sprint ga ik aan de gang met micro interacties. Daarvoor ga ik JavaScript gebruiken.
+Om dit te schetsen maak ik een Wireflow. 
+
 
 
 
