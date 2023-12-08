@@ -135,13 +135,44 @@ Ik gebruik dezelfde styling voor beide HTML sections. Ze hebben allebei dezelfde
 **JavaScript**
 
 <br>
+
 De JavaScript om deze section te laten werken met de buttons is vrij simpel. Ik moet typen dat wanneer ik klik op een knop de active class word toegevoegd en bij de andere knop de active class verwijderd moet worden. <br>
 
 'wantedBtn': Dit is een variabele die verwijst naar een HTML-element. Het is vergelijkbaar met de offeredBtn, maar in dit geval verwijst het naar een element dat de naam wantedBtn heeft.
+
 <br>
 '.classList': Dit refereert naar de lijst van classes die aan het wantedBtn element zijn toegekend.
+
 <br>
 '.add("active")': Deze methode wordt gebruikt om een nieuwe klasse toe te voegen aan het element. In dit geval wordt de klasse "active" toegevoegd.
+
 <br>
 '.remove("active")': Deze methode verwijdert een klasse van het element. Hier wordt de klasse "active" verwijderd van wantedBtn.
+<br>
+
+```JavaScript
+/* gebruik getElementById als je class wilt selecterem, alleen elementen werken met queryselector*/
+const offeredBtn = document.getElementById('offered');
+const wantedBtn = document.getElementById('wanted');  /*niet vergeten een id bij je class te zetten in html*/
+const offeredList = document.getElementById('card-list-offered');
+const wantedList = document.getElementById('card-list-wanted');
+
+
+offeredBtn.addEventListener('click', function() {
+    offeredBtn.classList.add("active")
+    wantedBtn.classList.remove("active")
+    
+    offeredList.classList.add('active')
+    wantedList.classList.remove('active')
+})
+
+wantedBtn.addEventListener('click', function() {
+    wantedBtn.classList.add("active")
+    offeredBtn.classList.remove("active")
+    
+    offeredList.classList.remove('active')
+    wantedList.classList.add('active')
+})
+```
+
 
