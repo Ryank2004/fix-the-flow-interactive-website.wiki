@@ -10,6 +10,7 @@ Deze JavaScript had ik gegenereerd via ChatGpt. De bot gebruikte "if" en "if els
 
 ## Buttons bouwen
 
+**CSS**
 De de button tekst moet groen zijn met een groene underline als ze actief zijn. De button "aangeboden" is standaard actief wanneer de website word geopend of word herladen.
 ```css
 /*active class voor de microinteracte
@@ -18,6 +19,7 @@ De de button tekst moet groen zijn met een groene underline als ze actief zijn. 
     color: var(--third-color); /* Make the text green */
     border-bottom: 3px solid var(--third-color); /* Green underline */
 ```
+**HTML**
 Hieronder in de html zie je dat bij de "offered" button de active class standaard is toegepast.
 
 Omdat ik gebruik maak van 2 buttons waarbij ik verschillende JS wil toepassen kan ik niet gebruik maken van de QuerySelector, want die gebruik je voor elementen. Zoals je ziet heb ik de 2 buttons allebei een eigen ID gegeven zodat je gebruik kan maken van de GetElementById methode. 
@@ -35,6 +37,8 @@ Omdat ik gebruik maak van 2 buttons waarbij ik verschillende JS wil toepassen ka
 ```
 <br>
 
+**JavaScript**
 Met JavaScript moet ik ervoor zorgen dat als ik op een knop word klik dat de andere button niet meer de "active" class bezit, maar dat die word toegepast op de geklikte knop. Dit heb ik gemaakt als volgt:
+<br>
 <img width="1000" alt="image" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/c6f63aa8-c8ed-45b3-852e-e753f9b84078">
 
