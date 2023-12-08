@@ -2,6 +2,7 @@
 
 Op Woensdag 6 december was het zo ver, voor het eerst gingen we aan de slag met JS. 
 De uitleg van Koop was duidelijk en begreep eigenlijk snel hoe het in elkaar zat.
+Ik met deze pagina de focus op het bouwen met JavaScript leggen. De CSS conventions, properties en nesting kan je hier vinden:(https://github.com/Ryank2004/fix-the-flow-interactive-website/wiki/CSS-conventies,-properties-en-nesting)
 
 Toen ik begon met bouwen heb ik de bestaande JavaScript verwijderd van de 2 buttons "aangeboden" en "gezocht".
 Deze JavaScript had ik gegenereerd via ChatGpt. De bot gebruikte "if" en "if else". Koop vertelde mij dat dit erg onhandig is en dat je het korter kan schrijven met de manier waarop hij het had uitgelegd, die zie je hier op de foto.
