@@ -6,3 +6,7 @@ Deze JavaScript had ik gegenereerd via ChatGpt. De bot gebruikte "if" en "if els
 
 ![IMG_0200](https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/2c3efc04-0abd-46c0-ad26-b815d6601cde)
 
+<br>
+
+<img width="1024" alt="image" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/c6f63aa8-c8ed-45b3-852e-e753f9b84078">
+
