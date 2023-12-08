@@ -8,7 +8,7 @@ Deze JavaScript had ik gegenereerd via ChatGpt. De bot gebruikte "if" en "if els
 
 ![IMG_0200](https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/2c3efc04-0abd-46c0-ad26-b815d6601cde)
 
-## Buttons bouwen
+## Buttons
 
 **CSS** <br>
 <br>
@@ -54,3 +54,4 @@ Dit betekend eigenlijk "Wanneer er op de button word geklikt dan: ". <br>
 Vervolgens zet ik een add en remove van de active class er onder.<br>
 Dit doe ik precies het tegenovergestelde voor de ander knop.
 
+## sections
