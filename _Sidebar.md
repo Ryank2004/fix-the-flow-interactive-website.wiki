@@ -1,6 +1,7 @@
 ## 🏠 Home
 
 > [📦 Inhoud](https://github.com/Ryank2004/fix-the-flow-interactive-website/wiki/Inhoud)
+> [😈 Code conventies, properties en nesting]
 
 ## 🌱 Development Lifecycle
 
