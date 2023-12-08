@@ -49,7 +49,7 @@ Met JavaScript moet ik ervoor zorgen dat als ik op een knop word klik dat de and
 
 <br>
 
-Ik selecteer eerst ene ID waarbij ik een "AddEventListener" aan toevoeg met "click" <br>
+Ik selecteer eerst de ID waarbij ik een "AddEventListener" aan toevoeg met "click" <br>
 Dit betekend eigenlijk "Wanneer er op de button word geklikt dan: ". <br>
 Vervolgens zet ik een add en remove van de active class er onder.<br>
 Dit doe ik precies het tegenovergestelde voor de ander knop.
