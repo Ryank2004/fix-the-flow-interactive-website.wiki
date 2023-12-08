@@ -1,4 +1,4 @@
-## Inleding
+## Inleiding
 
 Op Woensdag 6 december was het zo ver, voor het eerst gingen we aan de slag met JS. 
 De uitleg van Koop was duidelijk en begreep eigenlijk snel hoe het in elkaar zat.
