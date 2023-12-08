@@ -133,10 +133,9 @@ Ik gebruik dezelfde styling voor beide HTML sections. Ze hebben allebei dezelfde
 <br>
 
 **JavaScript**
-
 <br>
 De JavaScript om deze section te laten werken met de buttons is vrij simpel. Ik moet typen dat wanneer ik klik op een knop de active class word toegevoegd en bij de andere knop de active class verwijderd moet worden. <br>
-
+<br>
 * 'wantedBtn': Dit is een variabele die verwijst naar een HTML-element. Het is vergelijkbaar met de offeredBtn, maar in dit geval verwijst het naar een element dat de naam wantedBtn heeft.
 * '.classList': Dit refereert naar de lijst van classes die aan het wantedBtn element zijn toegekend.
 * '.add("active")': Deze methode wordt gebruikt om een nieuwe klasse toe te voegen aan het element. In dit geval wordt de klasse "active" toegevoegd.
