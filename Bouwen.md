@@ -47,3 +47,10 @@ Met JavaScript moet ik ervoor zorgen dat als ik op een knop word klik dat de and
 
 <img width="1000" alt="image" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/c6f63aa8-c8ed-45b3-852e-e753f9b84078">
 
+<br>
+
+Ik selecteer eerst ene ID waarbij ik een "AddEventListener" aan toevoeg met "click" <br>
+Dit betekend eigenlijk "Wanneer er op de button word geklikt dan: ". 
+Vervolgens zet ik een add en remove van de active class er onder.
+Dit doe ik precies het tegenovergestelde voor de ander knop.
+
