@@ -2,9 +2,11 @@
 
 Welkom op de repository van mijn website voor de opdrachtgever De Hallen.
 
-In deze sprint ga ik aan de gang met micro interacties. Daarvoor ga ik JavaScript gebruiken.
-Om dit te schetsen maak ik een Wireflow. 
+Voor deze opdracht kies ik een User Story waarin een gebruiker iets moet doen, zoals het toevoegen van informatie aan een agenda of stap voor stap door een vragenlijst klikken, een chat-formulier of bijvoorbeeld een filter systeem.
 
+Als een gebruiker interactie heeft met een website, moet je goede feedback/feedforward ontwerpen en maken. Zo weet een gebruiker wat die kan verwachten en of de actie gelukt is.
+
+Na het kiezen van de User Story ga ik aan de gang met het ontwerpen van een Wireflow. Dit is een tekening waar je alle interacties ziet en verschillende fases van de website. Na de Wireflow maak ik een breakdown schets
 
 
 
