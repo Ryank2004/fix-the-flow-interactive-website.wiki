@@ -8,5 +8,19 @@ Deze JavaScript had ik gegenereerd via ChatGpt. De bot gebruikte "if" en "if els
 
 <br>
 
-<img width="1024" alt="image" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/c6f63aa8-c8ed-45b3-852e-e753f9b84078">
+Omdat ik gebruik maak van 2 buttons waarbij ik verschillende JS wil toepassen kan ik niet gebruik maken van de QuerySelector, want die gebruik je voor elementen. Ik heb de 2 buttons allebei een eigen ID gegeven zodat je gebruik kan maken van de GetElementById methode. 
+```html
+<!-- aangeboden en gezocht knoppen. id voor javascript.-->
+        <section class="marketplace">
+            <button id="offered" class="offered active">
+                <h3 tabindex="0">Aangeboden</h3>
+            </button>
+            <button id="wanted" class="wanted">
+                <h3 tabindex="0">Gezocht</h3>
+            </button>        
+        </section>
+```
+<br>
+
+<img width="700" alt="image" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/c6f63aa8-c8ed-45b3-852e-e753f9b84078">
 
