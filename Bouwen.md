@@ -8,8 +8,6 @@ Deze JavaScript had ik gegenereerd via ChatGpt. De bot gebruikte "if" en "if els
 
 ![IMG_0200](https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/2c3efc04-0abd-46c0-ad26-b815d6601cde)
 
-<br>
-
 ## Buttons bouwen
 
 De de button tekst moet groen zijn met een groene underline als ze actief zijn. De button "aangeboden" is standaard actief wanneer de website word geopend of word herladen.
