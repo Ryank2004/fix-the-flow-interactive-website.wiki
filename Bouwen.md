@@ -55,3 +55,34 @@ Vervolgens zet ik een add en remove van de active class er onder.<br>
 Dit doe ik precies het tegenovergestelde voor de ander knop.
 
 ## sections
+
+**HTML**
+<br>
+Ik heb voor beide knoppen verschillende sections gemaakt. Er zit nog geen echte content in.
+Ze hebben beide een ID. Dit heb ik gedaan zodat de JavaScript ze kan onderscheiden van elkaar.
+<br>
+```html
+<!-- overzicht van de kaarten wanneer "actief" actief is -->
+        <section id="card-list-offered" class="card-list active">
+            <div class="card">
+                <img src="image1.jpg" alt="Image 1">
+                <h3>Aangeboden</h3>
+            </div>
+            <div class="card">
+                <img src="image2.jpg" alt="Image 2">
+                <h3>Aangeboden 2</h3>
+            </div>
+         </section>
+        
+         <!-- overzicht van de kaarten wanneer "gezocht" actief is -->
+        <section id="card-list-wanted" class="card-list">
+            <div class="card">
+                <img src="image1.jpg" alt="Image 1">
+                <h3>Gezocht</h3>
+            </div>
+            <div class="card">
+                <img src="image2.jpg" alt="Image 2">
+                <h3>Gezocht 2</h3>
+            </div>
+         </section>
+```
