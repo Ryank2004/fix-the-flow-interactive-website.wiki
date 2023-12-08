@@ -135,7 +135,6 @@ Ik gebruik dezelfde styling voor beide HTML sections. Ze hebben allebei dezelfde
 **JavaScript**
 
 <br>
-
 De JavaScript om deze section te laten werken met de buttons is vrij simpel. Ik moet typen dat wanneer ik klik op een knop de active class word toegevoegd en bij de andere knop de active class verwijderd moet worden. <br>
 
 * 'wantedBtn': Dit is een variabele die verwijst naar een HTML-element. Het is vergelijkbaar met de offeredBtn, maar in dit geval verwijst het naar een element dat de naam wantedBtn heeft.
