@@ -11,4 +11,5 @@ De website moet tevens voor iedereen te gebruiken zijn, ook jongeren dus. Het is
 
 Als buurtbewoner van Amsterdam-West wil ik een overzicht kunnen zien van wat er word aangeboden en gezocht, zodat ik me daarna verder kan inlezen en kan aanmelden of een initiatief kan aanmelden. 
 <br>
+
 <img width="756" alt="Screenshot 2023-12-04 at 09 59 24" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/287b965b-9642-4e17-85b9-40b60053608b">
