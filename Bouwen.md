@@ -1,3 +1,5 @@
+## Inleding
+
 Op Woensdag 6 december was het zo ver, voor het eerst gingen we aan de slag met JS. 
 De uitleg van Koop was duidelijk en begreep eigenlijk snel hoe het in elkaar zat.
 
@@ -7,8 +9,18 @@ Deze JavaScript had ik gegenereerd via ChatGpt. De bot gebruikte "if" en "if els
 ![IMG_0200](https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/2c3efc04-0abd-46c0-ad26-b815d6601cde)
 
 <br>
+## Buttons bouwen
 
+De de button tekst moet groen zijn met een groene underline als ze actief zijn. De button "aangeboden" is standaard actief wanneer de website word geopend of word herladen.
+```css
+/*active class voor de microinteracte
+  wordt gebruikt in js*/
+  .offered.active, .wanted.active {
+    color: var(--third-color); /* Make the text green */
+    border-bottom: 3px solid var(--third-color); /* Green underline */
+```
 Omdat ik gebruik maak van 2 buttons waarbij ik verschillende JS wil toepassen kan ik niet gebruik maken van de QuerySelector, want die gebruik je voor elementen. Ik heb de 2 buttons allebei een eigen ID gegeven zodat je gebruik kan maken van de GetElementById methode. 
+
 ```html
 <!-- aangeboden en gezocht knoppen. id voor javascript.-->
         <section class="marketplace">
