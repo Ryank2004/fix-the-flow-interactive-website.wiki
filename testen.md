@@ -17,3 +17,11 @@
 
 
 ## Feedback
+
+**Buurman**
+
+**Test 1**: Begreep het en klikte gelijk op de juiste interactie
+
+**Test 2**: Begreep het scenario van test 2 niet goed, deze heb ik direct aangepast voor de tweedejaars test.
+
+**Tweedejaars**: 
