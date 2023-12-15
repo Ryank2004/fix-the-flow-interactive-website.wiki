@@ -24,4 +24,11 @@
 
 **Test 2**: Begreep het scenario van test 2 niet goed, deze heb ik direct aangepast voor de tweedejaars test.
 
-**Tweedejaars**: 
+**Tweedejaars**
+
+**Test 1**: Ze ging snel naar het hamburger menu om te kijken of er een pagina was zoals "over ons"
+Het was niet duidelijk dat er een knop zat om meer informatie te lezen. 
+
+**Test 2**: De interactie tussen beide secties is duidelijk en werkt.
+
+
