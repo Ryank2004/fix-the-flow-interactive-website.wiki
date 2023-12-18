@@ -32,3 +32,9 @@ Het was niet duidelijk dat er een knop zat om meer informatie te lezen.
 **Test 2**: De interactie tussen beide secties is duidelijk en werkt.
 
 
+## Feedback & Feedforward <br>
+
+
+<img width="495" alt="Screenshot 2023-12-18 at 10 53 40" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/c4433803-3f52-40de-ba2a-df156b716fd1">
+
+
