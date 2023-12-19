@@ -37,4 +37,5 @@ Het was niet duidelijk dat er een knop zat om meer informatie te lezen.
 
 <img width="495" alt="Screenshot 2023-12-18 at 10 53 40" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/c4433803-3f52-40de-ba2a-df156b716fd1">
 
+<img width="500" alt="Screenshot 2023-12-18 at 10 54 33" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/11c07124-2013-42df-b429-e2721b732114">
 
