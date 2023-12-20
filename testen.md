@@ -34,7 +34,7 @@ Het was niet duidelijk dat er een knop zat om meer informatie te lezen.
 
 ## Zero state test <br>
 
-Bij deze test ga ik iemand de zero state van mijn website laten bekijken. Dit houd in dat er nog 0 interacties zijn gedaan. De test heeft 3 onderdelen. De test heb ik gedaan met Robin. Hij heeft de volgende 3 vragen beantwoord tijdens het bekijken en gebruiken van mijn website.<br>
+Bij deze test ga ik iemand de zero state van mijn website laten bekijken. Dit houd in dat er nog 0 interacties zijn gedaan. De test heeft 3 onderdelen. De test heb ik gedaan met Robin. Hij heeft de volgende 3 vragen beantwoord tijdens het bekijken en gebruiken van mijn website. Daarna moet ik een schets maken met een tweedejaars om de ontvangen feedback te verwerken<br>
 
 **Wat is er?** <br> 
 
@@ -52,8 +52,13 @@ Robin: Ik kan met het menu icoontje navigeren door verschillende pagina's van de
 
 Robin: Ik zou een korte uitleg geven over het concept. Ik weet toevallig wat Buurtcampus is en dat ik initiatieven te zien krijg. Misschien dat iemand anders dat totaal niet begrijpt. Eventueel ook een duidelijkere navigatie bar met meer informatie.
 
+**Shets** <br>
 
+![IMG_0236](https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/98c502b3-8f04-46a6-ba7c-f01ca79b69aa)
+<br>
 
+In deze schets heb ik extra iconen en button toegevoegd aan de navigatie bar. <br>
+Ook staat er een nieuwe sectie met een korte tekst en foto om een uitleg en indruk te geven van de Buurtcampus.
 
 
 
