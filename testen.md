@@ -32,6 +32,33 @@ Het was niet duidelijk dat er een knop zat om meer informatie te lezen.
 **Test 2**: De interactie tussen beide secties is duidelijk en werkt.
 
 
+## Zero state test <br>
+
+Bij deze test ga ik iemand de zero state van mijn website laten bekijken. Dit houd in dat er nog 0 interacties zijn gedaan. De test heeft 3 onderdelen. De test heb ik gedaan met Robin. Hij heeft de volgende 3 vragen beantwoord tijdens het bekijken en gebruiken van mijn website.<br>
+
+**Wat is er?** <br> 
+
+Robin: Ik zie een website genaamd "buurtinitiatieven". Door de grote letters "buren steunen buren" word het duidelijk dat het over buurtinitiatieven gaat. Die zie ik er onder ook staan op verschillende kaartjes. <br>
+
+**Waar ben je?** <br>
+
+Robin: Ik bevind me op de homepagina met een overzicht van buurtinitiatieven. Dit word aangeduid door de layout.
+
+**Waar kan je naar toe?** <br>
+
+Robin: Ik kan met het menu icoontje navigeren door verschillende pagina's van de website. Onderin zie ik een knop met active state van de aangeboden initiatieven met daarnaast een knop voor de gezochte initiatieven. Hier kan ik tussen wisselen. Ook staat er op de kaartjes van de initiatieven dat je kan doorverwezen worden voor meer informatie.
+
+**Feedback** <br>
+
+Robin: Ik zou een korte uitleg geven over het concept. Ik weet toevallig wat Buurtcampus is en dat ik initiatieven te zien krijg. Misschien dat iemand anders dat totaal niet begrijpt. Eventueel ook een duidelijkere navigatie bar met meer informatie.
+
+
+
+
+
+
+
+
 ## Feedback & Feedforward <br>
 
 
