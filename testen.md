@@ -69,8 +69,18 @@ Ook staat er een nieuwe sectie met een korte tekst en foto om een uitleg en indr
 
 <img width="495" alt="Screenshot 2023-12-18 at 10 53 40" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/c4433803-3f52-40de-ba2a-df156b716fd1">
 <br>
+**Zero Sate**
 
-De gebruiker zit hier op de zero state pagina. Er is nog geen interactie gebeurt. De gebruiker krijgt gelijk feedback dat hij op de "aangeboden" sectie zit. Dit is te zien door de groene underline en kleur van tekst in de button. Ik kan jammer genoeg geen screenshot maken met mijn cursor er op, want als je over de buttons hovered veranderd de cursor in een pointer. Dat indiceert dat je op de buttons kan klikken. Door de "lees meer" met een pijl kan de gebruiker zien dat hij verder kan gaan op de website door daar op te klikken.
+De gebruiker zit hier op de zero state pagina. Er is nog geen interactie gebeurt. De gebruiker krijgt gelijk feedback dat hij op de "aangeboden" sectie zit. Dit is te zien door de groene underline en kleur van tekst in de button. Ik kan jammer genoeg geen screenshot maken met mijn cursor er op, want als je over de buttons hovered veranderd de cursor in een pointer. Dat indiceert dat je op de buttons kan klikken. Door de "lees meer" met een pijl kan de gebruiker zien dat hij verder kan gaan op de website door daar op te klikken. <br>
 
-<img width="500" alt="Screenshot 2023-12-18 at 10 54 33" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/11c07124-2013-42df-b429-e2721b732114">
+<img width="500" alt="Screenshot 2023-12-18 at 10 54 33" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/11c07124-2013-42df-b429-e2721b732114"> <br>
+
+**Interactie**
+
+Wanneer de gebruiker van sectie veranderd door op de "gezocht" button te klikken geeft de button dit ook aan. De active state word op de "gezocht" button gezet. De gebruiker ontvangt feedback over waar hij zich bevindt.
+
+**Progresive Disclosure**
+
+Ik maak gebruik van Progressive Disclosure in de vorm van meerdere data die efficiënt word laten zien aan de gebruiker. In de plaats van alles op één pagina te gooien verstop ik de helft die niet van pas komt voor de gebruiker. Zo kan ik meer laten zien op een kleinere plek.
+
 
