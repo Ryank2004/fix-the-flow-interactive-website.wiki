@@ -14,4 +14,3 @@ De paarse kleur gebruik ik voor de interactie en de User Flow.
 De groene kleur is voor de actieve sectie.
 Ik heb elk scherm een titel en nummer gegeven en daaronder staat er wat een user doet en wat daarna zal gebeuren.
 
-## Breakdown schets
