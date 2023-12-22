@@ -1,5 +1,6 @@
 ## User Test
 
+Bij deze test moet ik een taak en scenario schrijven. Mijn buurman kijkt of het scenario duidelijk is. Zo ja? Dan laat ik een tweedejaars de taken uitvoeren zonder enige hulp te verlenen. De tweedejaars zal hard op denken en alle stappen in zijn of haar hoofd vertellen. Vervolgens documenteer ik de feedback en ga ik die verwerken.
 
 ## Test 1
 
