@@ -68,6 +68,9 @@ Ook staat er een nieuwe sectie met een korte tekst en foto om een uitleg en indr
 
 
 <img width="495" alt="Screenshot 2023-12-18 at 10 53 40" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/c4433803-3f52-40de-ba2a-df156b716fd1">
+<br>
+
+De gebruiker zit hier op de zero state pagina. Er is nog geen interactie gebeurt. De gebruiker krijgt gelijk feedback dat hij op de "aangeboden" sectie zit. Dit is te zien door de groene underline en kleur van tekst in de button. Ik kan jammer genoeg geen screenshot maken met mijn cursor er op, want als je over de buttons hovered veranderd de cursor in een pointer. Dat indiceert dat je op de buttons kan klikken. Door de "lees meer" met een pijl kan de gebruiker zien dat hij verder kan gaan op de website door daar op te klikken.
 
 <img width="500" alt="Screenshot 2023-12-18 at 10 54 33" src="https://github.com/Ryank2004/fix-the-flow-interactive-website/assets/25478764/11c07124-2013-42df-b429-e2721b732114">
 
